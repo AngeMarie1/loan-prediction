@@ -1,0 +1,11 @@
+# Ignore sensitive files
+config/db.php
+.env
+
+# Ignore uploads
+uploads/
+vendor/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
